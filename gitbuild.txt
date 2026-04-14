@@ -1,0 +1,182 @@
+Got it 👍 You want to *push your project INCLUDING data (files, SQL, code, everything) to GitHub* and want clear steps.
+
+Here is the **complete simple guide** 👇
+
+---
+
+# 🚀 Push FULL Project (Code + Data) to GitHub
+
+---
+
+# 🟢 STEP 1: Go to your project folder
+
+Open terminal in your project folder:
+
+```bash id="s1"
+cd path/to/your/project
+```
+
+Example:
+
+```bash id="s2"
+cd D:\HibernateProject
+```
+
+---
+
+# 🟢 STEP 2: Initialize Git (only first time)
+
+```bash id="s3"
+git init
+```
+
+👉 This makes your project a Git repository
+
+---
+
+# 🟢 STEP 3: Check what will be uploaded
+
+```bash id="s4"
+git status
+```
+
+👉 You will see all files (code + data + folders)
+
+---
+
+# 🟢 STEP 4: IMPORTANT – Include ALL data files
+
+### Make sure these are inside your project:
+
+* Java files (`.java`)
+* Resources (`.xml`, `hibernate.cfg.xml`)
+* SQL files (`.sql`)
+* Any data files (`.txt`, `.csv`)
+* src folder
+* pom.xml (if Maven)
+
+✔ If they are in project → Git will upload everything
+
+---
+
+# 🟢 STEP 5: Add ALL files
+
+```bash id="s5"
+git add .
+```
+
+👉 This means:
+
+> “Add everything (code + data + config)”
+
+---
+
+# 🟢 STEP 6: Commit (save snapshot)
+
+```bash id="s6"
+git commit -m "Uploading full project with data"
+```
+
+---
+
+# 🟢 STEP 7: Connect to GitHub repo
+
+Copy your repo link:
+
+```text id="s7"
+https://github.com/your-username/HibernateProject.git
+```
+
+Then run:
+
+```bash id="s8"
+git remote add origin https://github.com/your-username/HibernateProject.git
+```
+
+---
+
+# 🟢 STEP 8: Push everything to GitHub
+
+```bash id="s9"
+git branch -M main
+git push -u origin main
+```
+
+---
+
+# 🎉 DONE!
+
+Now your GitHub repo will contain:
+✔ Java code
+✔ Hibernate config
+✔ SQL files
+✔ All project data
+
+---
+
+# ⚠️ VERY IMPORTANT (DATA SAFETY)
+
+## ❌ Do NOT push:
+
+* Passwords
+* Database username/password
+* Personal API keys
+
+👉 Put them in:
+
+```
+application.properties (and ignore it)
+```
+
+OR use `.gitignore`
+
+---
+
+# 🟡 OPTIONAL (VERY IMPORTANT): .gitignore file
+
+Create a file:
+
+```text id="s10"
+.gitignore
+```
+
+Add:
+
+```text id="s11"
+target/
+*.class
+.idea/
+*.iml
+.DS_Store
+```
+
+👉 This prevents unnecessary files from uploading
+
+---
+
+# 🧠 SIMPLE FLOW
+
+```text id="s12"
+init → add → commit → connect → push
+```
+
+---
+
+# 👍 FINAL SUMMARY
+
+👉 To upload EVERYTHING:
+
+* Use `git add .`
+* Then commit
+* Then push
+
+✔ That’s it — all data + code goes to GitHub
+
+---
+
+If you want, I can also show:
+🔥 How to upload project from Eclipse directly
+🔥 How to update GitHub after changes
+🔥 How to delete mistakes from GitHub repo
+
+Just tell 👍
